@@ -1,8 +1,8 @@
-## Scope & Axiomatic Boundaries / 適用範囲および公理的境界
-
 * **Author / 著者:** Moriaki Mizuno (`MU-300`)
 * **Framework / 体系:** Principal Ideal Cosmology (単項イデアル宇宙論)
 * **License / ライセンス:** CC0 1.0 Universal (Public Domain Dedication)
+
+## Scope & Axiomatic Boundaries / 適用範囲および公理的境界
 
 ---
 
