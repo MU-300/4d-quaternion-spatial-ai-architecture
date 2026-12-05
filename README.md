@@ -1,5 +1,11 @@
 ## Scope & Axiomatic Boundaries / 適用範囲および公理的境界
 
+* **Author / 著者:** Moriaki Mizuno (`MU-300`)
+* **Framework / 体系:** Principal Ideal Cosmology (単項イデアル宇宙論)
+* **License / ライセンス:** CC0 1.0 Universal (Public Domain Dedication)
+
+---
+
 ### 1. Axiom of Dimensionlessness & Metric-Free Formulation (無次元性および計量排除の公理)
 All algebraic operations in this framework—specifically cyclic frame-rate rotation ($C_n$) and orthogonal projection ($P_1 + P_2 = 1, \; P_1 P_2 = 0$)—are strictly defined over **dimensionless, metric-free algebraic structures**. This architecture does not incorporate external physical units (e.g., SI units such as meters, seconds, kilograms, or joules), continuous spacetime metrics, or empirical dimensional constants.
 本体系におけるすべての代数的演算――すなわち基本フレームレート $C_n$ における離散回転および直交射影（$P_1 + P_2 = 1, \; P_1 P_2 = 0$）――は、**物理単位や連続時空の計量を一切排除した純粋な無次元構造**の上で厳密に定義される。メートル、秒、キログラム、ジュールなどの外部計量単位や経験的な次元付き物理定数は本公理系に含まれない。
