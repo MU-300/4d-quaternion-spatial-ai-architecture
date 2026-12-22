@@ -1,7 +1,7 @@
 * **Author / 著者:** Moriaki Mizuno (`MU-300`)
 * **Framework / 体系:** Principal Ideal Cosmology (単項イデアル宇宙論)
 * [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25467561.svg)](https://doi.org/10.5281/zenodo.25467561)
-* **License / ライセンス:** CC0 1.0 Universal (Public Domain Dedication)
+* [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
 
 ## Scope & Axiomatic Boundaries / 適用範囲および公理的境界
 
